@@ -1,5 +1,8 @@
 # LukeTenn — static test build
 
+**Live:** https://luketenn.github.io/luketenn-site/  
+**Source:** https://github.com/LukeTenn/luketenn-site
+
 A static rebuild of the temporarily published LukeTenn Wix site, made to test the
 move from Wix to GitHub Pages. No Wix runtime, no Wix ads, no platform lock-in.
 
