@@ -1,0 +1,189 @@
+{
+  "source": {
+    "site_name": "LukeTenn",
+    "published_url": "https://luketennfilms.wixsite.com/luketenn",
+    "editor_url": "https://luketennfilms-luketenn.editor.wix.com/html/editor/web/renderer/edit/fd62023e-56d6-4ad7-aba3-b35921915480",
+    "extracted_on": "2026-12-08",
+    "note": "Extracted from the temporarily published Wix site. Wix has no export API, so this is a DOM and asset extraction of the published pages."
+  },
+  "contact": {
+    "email": "luketennfilms@gmail.com",
+    "social": {
+      "youtube": "https://www.youtube.com/@LukeTenn_Films/videos",
+      "x": "https://x.com/LukeTennFilms"
+    },
+    "partners": [
+      "Creamy's Wonderland",
+      "MRB"
+    ]
+  },
+  "pages": {
+    "home": {
+      "url": "https://luketennfilms.wixsite.com/luketenn",
+      "title": "🐴 LukeTenn | Games, Movies, Comic and More for the Whole Family",
+      "headings": [
+        [
+          2,
+          "Discover the World of LukeTenn"
+        ]
+      ],
+      "visible_text_chars": 366
+    },
+    "gallery": {
+      "url": "https://luketennfilms.wixsite.com/luketenn/luketenn-gallery",
+      "title": "🐴 LukeTenn Gallery | LukeTenn",
+      "headings": [],
+      "visible_text_chars": 321
+    },
+    "products": {
+      "url": "https://luketennfilms.wixsite.com/luketenn/products",
+      "title": "🐴 Products | LukeTenn",
+      "headings": [
+        [
+          1,
+          "Games"
+        ],
+        [
+          1,
+          "Movies"
+        ]
+      ],
+      "visible_text_chars": 304
+    },
+    "services": {
+      "url": "https://luketennfilms.wixsite.com/luketenn/services",
+      "title": "🐴 Services | LukeTenn",
+      "headings": [],
+      "visible_text_chars": 321
+    }
+  },
+  "assets": [
+    {
+      "file": "assets/luketenn-logo.png",
+      "bytes": 32088,
+      "wix_media": "61199e_7f559177be164eb9b0c8520a173e04c1~mv2.png",
+      "width": 1420,
+      "height": 320,
+      "found_on_pages": [
+        "gallery",
+        "home",
+        "products",
+        "services"
+      ]
+    },
+    {
+      "file": "assets/hero-wide-2500x853.png",
+      "bytes": 1418853,
+      "wix_media": "61199e_8a7e80492363499ebfb7bda14e4db46d~mv2.png",
+      "width": 2500,
+      "height": 853,
+      "found_on_pages": [
+        "home"
+      ]
+    },
+    {
+      "file": "assets/hero-1920x1080.png",
+      "bytes": 2653749,
+      "wix_media": "61199e_8e8984168c484a4abf64d4943132c9a6~mv2.png",
+      "width": 1920,
+      "height": 1080,
+      "found_on_pages": [
+        "home"
+      ]
+    },
+    {
+      "file": "assets/gallery-1-600x900.png",
+      "bytes": 417218,
+      "wix_media": "61199e_11f729c91e714b63b6c295304d52634d~mv2.png",
+      "width": 600,
+      "height": 900,
+      "found_on_pages": [
+        "home",
+        "products"
+      ]
+    },
+    {
+      "file": "assets/gallery-2-1443x1443.png",
+      "bytes": 2499427,
+      "wix_media": "61199e_e2a5026a62fc491dab0ae85de606bc17~mv2.png",
+      "width": 1443,
+      "height": 1443,
+      "found_on_pages": [
+        "home"
+      ]
+    },
+    {
+      "file": "assets/gallery-3-1055x1600.png",
+      "bytes": 1123831,
+      "wix_media": "61199e_9e120986b1d746e7bb23c90dff52b5ba~mv2.png",
+      "width": 1055,
+      "height": 1600,
+      "found_on_pages": [
+        "home"
+      ]
+    },
+    {
+      "file": "assets/gallery-4-600x900.png",
+      "bytes": 507909,
+      "wix_media": "61199e_8d1251b2fd3b4763a9dcafb289154fe5~mv2.png",
+      "width": 600,
+      "height": 900,
+      "found_on_pages": [
+        "home",
+        "products"
+      ]
+    },
+    {
+      "file": "assets/gallery-5-721x721.png",
+      "bytes": 654415,
+      "wix_media": "61199e_cc3a9c0f08254518b754a5afee4bd869~mv2.png",
+      "width": 721,
+      "height": 721,
+      "found_on_pages": [
+        "home",
+        "products"
+      ]
+    },
+    {
+      "file": "assets/gallery-6-721x721.png",
+      "bytes": 1004906,
+      "wix_media": "61199e_418622e0c2884af1a63c448539155d6a~mv2.png",
+      "width": 721,
+      "height": 721,
+      "found_on_pages": [
+        "home",
+        "products"
+      ]
+    },
+    {
+      "file": "assets/gallery-header-1920x1080.png",
+      "bytes": 659592,
+      "wix_media": "61199e_b517090a414c47779b3cfbf87f92f31a~mv2.png",
+      "width": 1920,
+      "height": 1080,
+      "found_on_pages": [
+        "gallery"
+      ]
+    },
+    {
+      "file": "assets/product-1-600x900.png",
+      "bytes": 996972,
+      "wix_media": "61199e_09e18bfb03d54234a3deabd39d3b8abb~mv2.png",
+      "width": 600,
+      "height": 900,
+      "found_on_pages": [
+        "products"
+      ]
+    },
+    {
+      "file": "assets/product-2-721x721.png",
+      "bytes": 365298,
+      "wix_media": "61199e_e3e6760a61cf4c11ab23ba8ccb70d658~mv2.png",
+      "width": 721,
+      "height": 721,
+      "found_on_pages": [
+        "products"
+      ]
+    }
+  ]
+}
