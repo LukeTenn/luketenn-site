@@ -9,126 +9,64 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-red">
       <a class="brand" href="index.html" aria-label="LukeTenn home">
-        <img src="assets/luketenn-logo.png" alt="LukeTenn" width="220" height="50">
+        <img src="assets/luketenn-logo.png" alt="LukeTenn">
       </a>
-      <nav aria-label="Main">
-        <a href="#gallery">Gallery</a>
-        <a href="#products">Products</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
+    </div>
+    <div class="header-white">
+      <nav class="nav" aria-label="Main">
+        <a href="products.html">Products</a>
+        <a href="gallery.html" class="active" aria-current="page">LukeTenn Gallery</a>
+        <a href="services.html">Services</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main>
     <section class="hero">
-      <img src="assets/hero-wide-2500x853.png" alt="" width="2500" height="853">
-      <div class="wrap hero-copy">
-        <p class="eyebrow">LukeTenn</p>
-        <h1>Discover the World of LukeTenn</h1>
-        <p class="lede">Games, movies, comics and more for the whole family.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#gallery">Explore the gallery</a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        </div>
-      </div>
+      <img src="assets/hero-1920x1080.png" alt="">
+      <span class="hero-page">1/2</span>
     </section>
 
-    <section id="gallery" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Gallery</p>
-          <h2>Images from across the LukeTenn universe</h2>
-          <p class="section-note">A look at the characters, worlds and stories coming together at LukeTenn.</p>
-        </div>
-        <div class="grid">
-          <figure class="card">
-            <img src="assets/gallery-1-600x900.png" alt="LukeTenn gallery image 1" width="600" height="900" loading="lazy" decoding="async">
-          </figure>
-          <figure class="card">
-            <img src="assets/gallery-2-1443x1443.png" alt="LukeTenn gallery image 2" width="1443" height="1443" loading="lazy" decoding="async">
-          </figure>
-          <figure class="card">
-            <img src="assets/gallery-3-1055x1600.png" alt="LukeTenn gallery image 3" width="1055" height="1600" loading="lazy" decoding="async">
-          </figure>
-          <figure class="card">
-            <img src="assets/gallery-4-600x900.png" alt="LukeTenn gallery image 4" width="600" height="900" loading="lazy" decoding="async">
-          </figure>
-          <figure class="card">
-            <img src="assets/gallery-5-721x721.png" alt="LukeTenn gallery image 5" width="721" height="721" loading="lazy" decoding="async">
-          </figure>
-          <figure class="card">
-            <img src="assets/gallery-6-721x721.png" alt="LukeTenn gallery image 6" width="721" height="721" loading="lazy" decoding="async">
-          </figure>
-        </div>
-      </div>
+    <section class="intro">
+      <h2>Discover the World of LukeTenn</h2>
     </section>
 
-    <section id="products" class="section section-alt">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Products</p>
-          <h2>Games, movies and comics</h2>
-          <p class="section-note">Something for every age and every kind of family day.</p>
-        </div>
-        <div class="grid grid-products">
-          <figure class="card">
-            <img src="assets/product-1-600x900.png" alt="LukeTenn product 1" width="600" height="900" loading="lazy" decoding="async">
-          </figure>
-          <figure class="card">
-            <img src="assets/product-2-721x721.png" alt="LukeTenn product 2" width="721" height="721" loading="lazy" decoding="async">
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="services" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Services</p>
-          <h2>Partnerships and story work</h2>
-          <p class="section-note">For media, games, comics and collaborations, get in touch.</p>
-        </div>
-        <div class="service-cta">
-          <div>
-            <h3>Let's build something family-friendly</h3>
-            <p>Tell us what you are working on and we will pick it up from there.</p>
-          </div>
-          <a class="btn btn-primary" href="mailto:luketennfilms@gmail.com">Contact us</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-contact">
-      <div class="wrap contact-inner">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let's work together</h2>
-          <p class="section-note">LukeTenn Films<br><a href="mailto:luketennfilms@gmail.com">luketennfilms@gmail.com</a></p>
-        </div>
-        <div class="contact-links">
-          <a href="https://www.youtube.com/@LukeTenn_Films/videos" rel="noopener">YouTube</a>
-          <a href="https://x.com/LukeTennFilms" rel="noopener">X (Twitter)</a>
-          <a href="index.html">About Us</a>
-        </div>
+    <section class="strip-wrap" aria-label="LukeTenn gallery">
+      <div class="strip">
+        <img class="w1" src="assets/gallery-1-600x900.png" alt="LukeTenn gallery image 1" width="236" height="354">
+        <img class="w2" src="assets/gallery-2-1443x1443.png" alt="LukeTenn gallery image 2" width="354" height="354">
+        <img class="w3" src="assets/gallery-3-1055x1600.png" alt="LukeTenn gallery image 3" width="233" height="354">
+        <img class="w1" src="assets/gallery-4-600x900.png" alt="LukeTenn gallery image 4" width="236" height="354">
+        <img class="w2" src="assets/gallery-5-721x721.png" alt="LukeTenn gallery image 5" width="354" height="354">
+        <img class="w2" src="assets/gallery-6-721x721.png" alt="LukeTenn gallery image 6" width="354" height="354">
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>&copy; 2025 LukeTenn. &copy; 2016 - 2025</p>
-      <p class="footer-links">
-        <a href="mailto:luketennfilms@gmail.com">Email</a>
-        <a href="https://www.youtube.com/@LukeTenn_Films/videos" rel="noopener">YouTube</a>
-        <a href="https://x.com/LukeTennFilms" rel="noopener">X</a>
-        <span>Partners: Creamy's Wonderland, MRB</span>
-      </p>
+    <div class="footer-top">
+      <div class="footer-col">
+        <p class="footer-heading">Contact Us</p>
+        <a class="footer-link" href="mailto:luketennfilms@gmail.com">luketennfilms@gmail.com</a>
+        <p class="footer-link">Feedback</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Our Partners</p>
+        <p class="footer-link">Creamy's Wonderland</p>
+        <p class="footer-link">About Us</p>
+        <p class="footer-link">MRB</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Follow Us</p>
+        <a class="footer-link" href="https://www.youtube.com/@LukeTenn_Films/videos" rel="noopener">YouTube</a>
+        <a class="footer-link" href="https://x.com/LukeTennFilms" rel="noopener">X (Twitter)</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy;2025 LukeTenn. &copy;2016 - 2025</p>
     </div>
   </footer>
 </body>
