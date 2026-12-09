@@ -26,8 +26,19 @@
 
   <main>
     <section class="hero">
-      <img src="assets/hero-wide-2500x853.png" alt="" width="2500" height="853">
-      <span class="hero-page">1/2</span>
+      <div class="hero-track">
+        <img class="hero-slide" src="assets/hero-wide-2500x853.png" alt="" width="2500" height="853">
+        <img class="hero-slide" src="assets/hero-1920x1080.png" alt="LukeTenn" width="1920" height="1080">
+      </div>
+      <div class="hero-controls">
+        <button class="hero-btn hero-prev" type="button" aria-label="Previous image">&#10094;</button>
+        <div class="hero-dots">
+          <button class="hero-dot active" type="button" data-slide="0" aria-label="Show image 1"></button>
+          <button class="hero-dot" type="button" data-slide="1" aria-label="Show image 2"></button>
+        </div>
+        <button class="hero-btn hero-next" type="button" aria-label="Next image">&#10095;</button>
+      </div>
+      <span class="hero-page"><span id="hero-current">1</span>/2</span>
     </section>
 
     <section class="intro">
@@ -69,5 +80,70 @@
       <p>&copy;2025 LukeTenn. &copy;2016 - 2025</p>
     </div>
   </footer>
+
+  <script>
+    (() => {
+      const hero = document.querySelector('.hero');
+      if (!hero) return;
+
+      const track = hero.querySelector('.hero-track');
+      const dots = [...hero.querySelectorAll('.hero-dot')];
+      const current = document.getElementById('hero-current');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const delay = 5000;
+      let atEnd = false;
+      let timer = null;
+
+      function render() {
+        const index = Number(atEnd);
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+        if (current) current.textContent = index + 1;
+      }
+
+      function show(end) {
+        atEnd = end;
+        track.style.transform = atEnd ? 'translateX(-50%)' : 'translateX(0)';
+        render();
+      }
+
+      function stop() {
+        if (timer) clearInterval(timer);
+        timer = null;
+      }
+
+      function start() {
+        stop();
+        if (reduceMotion) return;
+        timer = setInterval(() => show(!atEnd), delay);
+      }
+
+      function restart() {
+        stop();
+        start();
+      }
+
+      dots.forEach((dot, i) => dot.addEventListener('click', () => {
+        show(i === 1);
+        restart();
+      }));
+
+      hero.querySelector('.hero-next').addEventListener('click', () => {
+        show(!atEnd);
+        restart();
+      });
+
+      hero.querySelector('.hero-prev').addEventListener('click', () => {
+        show(!atEnd);
+        restart();
+      });
+
+      hero.addEventListener('mouseenter', stop);
+      hero.addEventListener('mouseleave', start);
+      hero.addEventListener('focusin', stop);
+      hero.addEventListener('focusout', start);
+
+      start();
+    })();
+  </script>
 </body>
 </html>
